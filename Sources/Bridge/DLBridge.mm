@@ -365,7 +365,7 @@ private:
         sdiLog(@"Desktop Video API version: (CreateDeckLinkAPIInformationInstance returned null)");
     }
 
-    // Per-IID diagnostic dump. Visible in Console.app (filter "sdi-scope")
+    // Per-IID diagnostic dump. Visible in Console.app (filter "feedtap")
     // or in the Terminal when running the binary directly.
     const char *inputLabels[]  = { "16.6-current", "15.3.1", "14.2.1", "11.5.1", "11.4", "10.11" };
     const char *outputLabels[] = { "16.6-current", "15.3.1", "14.2.1", "11.4",   "10.11" };

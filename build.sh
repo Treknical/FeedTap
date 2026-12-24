@@ -2,8 +2,8 @@
 # FeedTap — one-command build.
 # Produces:   build/FeedTap.app   and   build/FeedTap.dmg
 # Requires:   Xcode (full install), git, hdiutil (bundled with macOS).
-# No SDK download, no env vars to set. On first run it fetches the DeckLink SDK
-# headers into vendor/DeckLinkSDK/ from the OBS Studio mirror.
+# On first run it needs the Blackmagic DeckLink SDK (downloaded by you — see
+# step 1 below) and clones + builds Syphon; both are then cached in vendor/.
 
 set -euo pipefail
 

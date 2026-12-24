@@ -62,3 +62,7 @@ fastlane/screenshots/**/*.png
 fastlane/test_output
 
 .DS_Store
+
+# Build output and locally cached third-party SDKs (re-created by build.sh)
+build/
+vendor/

@@ -31,7 +31,7 @@ typedef NS_ENUM(NSInteger, DLPixelFormat) {
 extern NSNotificationName const DLDiagnosticNotification;
 
 // Append a diagnostic line from Swift. Writes to NSLog, the log file at
-// ~/Library/Logs/SDIScope.log, and posts DLDiagnosticNotification.
+// ~/Library/Logs/FeedTap.log, and posts DLDiagnosticNotification.
 #ifdef __cplusplus
 extern "C"
 #endif
